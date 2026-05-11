@@ -1,0 +1,89 @@
+@use '../../sass/main.scss' as *;
+
+.accomodation_info {
+    max-width: 1240px;
+    margin: 30px auto;
+    padding: 0 20px;
+
+    &_top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        @media screen and (max-width: 768px) {
+            flex-direction: column;
+        }
+    }
+
+    .accomodation_title_part {
+        color: $color-secondary;
+        h2 {
+            font-size: 36px;
+            font-weight: 500;
+            margin: 0;
+        }
+        p {
+            font-size: 18px;
+            margin: 10px 0 20px;
+        }
+    }
+
+    .accomodation_tags {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .accomodation_host_rating {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 20px;
+
+        @media screen and (max-width: 768px) {
+            flex-direction: row-reverse;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .host_identity {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            p {
+                font-size: 18px;
+                color: $color-secondary;
+                text-align: right;
+                width: min-content;
+                margin: 0;
+                line-height: 1.2;
+            }
+
+            img {
+                width: 64px;
+                height: 64px;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+        }
+    }
+
+    .accomodation_collapse {
+        display: flex;
+        justify-content: space-between;
+        gap: 80px; // Espace entre les deux
+        margin-top: 30px;
+
+        @media screen and (max-width: 768px) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        & > * {
+            flex: 1;
+        }
+    }
+}
