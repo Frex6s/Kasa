@@ -5,21 +5,23 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    color: $color-primary; // Ta variable pour le rouge Kasa
+    color: #000;
     text-align: center;
     padding: 0 20px;
-    min-height: calc(100vh - 200px); // Pour pousser le footer en bas
+    min-height: calc(100vh - 200px);
 
     .error_title {
-        font-size: clamp(96px, 20vw, 288px); // Très grand 404
+        font-size: clamp(96px, 20vw, 288px);
         font-weight: 700;
         margin: 0;
+        color: $color-secondary;
     }
 
     .error_text {
         font-size: clamp(18px, 4vw, 36px);
         margin: 50px 0 130px 0;
         font-weight: 500;
+        color: $color-secondary;
 
         @media screen and (max-width: 768px) {
             margin: 20px 0 100px 0;
@@ -28,7 +30,7 @@
 
     .error_link {
         font-size: clamp(14px, 2vw, 18px);
-        color: $color-primary;
+        color: #000;
         text-decoration: underline;
         margin-bottom: 50px;
         
