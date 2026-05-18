@@ -1,23 +1,13 @@
-import './banner.scss'
+import './banner.scss';
 import { useLocation } from 'react-router-dom';
-import { useEffect, useState } from 'react';
 
 export default function Banner() {
+    const { pathname } = useLocation();
+    const isAboutPage = pathname === '/about';
 
-	const [aboutPage, setAboutPage] = useState(false);
-
-	const location = useLocation();
-	
-	useEffect(() => {
-		if(location.pathname === '/about'){
-			setAboutPage(true)
-		};
-		// eslint-disable-next-line
-	}, [])
-
-	return (
-		<section className={aboutPage ? 'banner_about' : 'banner'}>
-			{!aboutPage && <h2>Chez vous, partout et ailleurs</h2>}
-		</section>
-	)
+    return (
+        <section className={isAboutPage ? 'banner_about' : 'banner'}>
+            {!isAboutPage && <h2>Chez vous, partout et ailleurs</h2>}
+        </section>
+    );
 }

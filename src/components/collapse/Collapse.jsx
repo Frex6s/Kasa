@@ -18,9 +18,9 @@ export default function Collapse({title, content}) {
                     />
                 </h3>
                 <div className={toggle ? 'collapse_content' : 'collapse_content_hidden'}>
-                    {Array.isArray(content) ? content.map((item, index) => {
+                    {Array.isArray(content) ? content.map((item) => {
                         return (
-                            <p key={index}>{item}</p>
+                            <p key={item}>{item}</p>
                         )
                     }) : content
                     }

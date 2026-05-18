@@ -1,16 +1,16 @@
 @use '../../sass/main.scss' as *;
 
 .tag {
-    background-color: $color-secondary; // Ton rouge Kasa
+    background-color: $color-secondary;
     color: white;
     font-size: clamp(10px, 1.5vw, 14px);
     font-weight: 500;
     padding: 5px 25px;
-    border-radius: 10px; // Pour l'aspect arrondi
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    min-width: 115px; // Pour garder une taille harmonieuse
+    min-width: 115px;
     height: 25px;
     
     @media screen and (max-width: 768px) {

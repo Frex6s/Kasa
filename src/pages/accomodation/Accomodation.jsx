@@ -19,21 +19,20 @@ export default function Accomodation() {
   return (
     <>
       <Header />
-      <Carousel imageSlider={logement.pictures} />
+      {/* Correction ici : imageSlider devient imageCarousel */}
+      <Carousel imageCarousel={logement.pictures} />
+      
       <main className='accomodation_info'>
         <div className='accomodation_info_top'>
-          {/* Bloc Gauche : Titre, Lieu et Tags */}
           <div className='accomodation_title_part'>
             <h2>{logement.title}</h2>
             <p>{logement.location}</p>
             <div className='accomodation_tags'>
-              {logement.tags.map((tag, index) => (
-                <Tag key={index} tag={tag} />
+              {logement.tags.map((tag) => (
+                <Tag key={tag} tag={tag} />
               ))}
             </div>
           </div>
-
-          {/* Bloc Droite : Hôte (en haut) et Note (en bas) */}
           <div className='accomodation_host_rating'>
             <div className='host_identity'>
               <p>{logement.host.name}</p>
@@ -44,8 +43,6 @@ export default function Accomodation() {
             </div>
           </div>
         </div>
-
-        {/* Bloc Bas : Collapses côte à côte */}
         <div className='accomodation_collapse'>
           <Collapse title="Description" content={logement.description} />
           <Collapse title="Équipements" content={logement.equipments} />
