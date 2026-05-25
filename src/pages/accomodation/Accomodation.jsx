@@ -19,7 +19,6 @@ export default function Accomodation() {
   return (
     <>
       <Header />
-      {/* Correction ici : imageSlider devient imageCarousel */}
       <Carousel imageCarousel={logement.pictures} />
       
       <main className='accomodation_info'>

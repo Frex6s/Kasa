@@ -7,7 +7,12 @@ export default function Banner() {
 
     return (
         <section className={isAboutPage ? 'banner_about' : 'banner'}>
-            {!isAboutPage && <h2>Chez vous, partout et ailleurs</h2>}
+            {!isAboutPage && (
+                <h2>
+                    <span>Chez vous,</span>
+                    <span> partout et ailleurs</span>
+                </h2>
+            )}
         </section>
     );
 }

@@ -2,7 +2,6 @@ import './errorPage.scss'
 import Header from '../../components/header/Header'
 import Footer from '../../components/footer/Footer'
 import { Link } from 'react-router-dom'
-console.log('ErrorPage rendered') // Log pour vérifier le rendu de la page d'erreur
 export default function ErrorPage() {
     return (
         <>
